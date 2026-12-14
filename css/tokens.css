@@ -1,0 +1,195 @@
+/* ==========================================================================
+   AlmaLinux OS 10 — Design Tokens (Light & Dark Theme)
+   Všechny CSS proměnné jsou výhradně prefixovány --alma-*
+   ========================================================================== */
+
+html,
+html[data-theme="light"] {
+  color-scheme: light;
+
+  /* Typografie (čistě offline systémové fonty) */
+  --alma-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
+  --alma-font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Značková paleta AlmaLinux 10 */
+  --alma-navy: #0F2942;
+  --alma-cerulean: #107BBF;
+  --alma-cerulean-hover: #0B659E;
+  --alma-cerulean-text: #0C6AA6;
+  --alma-cerulean-soft: rgba(16, 123, 191, 0.10);
+  --alma-teal: #0D9488;
+  --alma-teal-hover: #0F766E;
+  --alma-teal-text: #0F766E;
+  --alma-teal-soft: rgba(13, 148, 136, 0.11);
+
+  /* Povrchy & pozadí (teplý alabastr + čistá bílá) */
+  --alma-bg: #F7F9FB;
+  --alma-bg-subtle: #EEF3F8;
+  --alma-surface: #FFFFFF;
+  --alma-surface-elevated: #FFFFFF;
+  --alma-surface-hover: #F1F5F9;
+  --alma-topbar-bg: rgba(255, 255, 255, 0.94);
+  --alma-sidebar-bg: #FFFFFF;
+
+  /* Text */
+  --alma-text-strong: #0F2942;
+  --alma-text: #1E293B;
+  --alma-text-secondary: #334155;
+  --alma-text-muted: #52637A;
+  --alma-text-inverse: #FFFFFF;
+
+  /* Ohraničení & děliče */
+  --alma-border: #DCE4EE;
+  --alma-border-strong: #C2D0E0;
+  --alma-divider: #E6ECF3;
+
+  /* Sémantické stavy (callouty, odznaky, validace) */
+  --alma-info: #0C6AA6;
+  --alma-info-bg: #EFF6FC;
+  --alma-info-border: #B8D9F0;
+
+  --alma-tip: #0F766E;
+  --alma-tip-bg: #ECFDF9;
+  --alma-tip-border: #A7E7DC;
+
+  --alma-warn: #B45309;
+  --alma-warn-bg: #FFFBEB;
+  --alma-warn-border: #FCD34D;
+
+  --alma-danger: #BE123C;
+  --alma-danger-bg: #FFF1F2;
+  --alma-danger-border: #FECDD3;
+
+  /* Inline kód */
+  --alma-inline-code-bg: #EBF1F6;
+  --alma-inline-code-text: #0F2942;
+  --alma-inline-code-border: #D4DFE9;
+
+  /* Kódové bloky & terminál (vysoký kontrast v obou režimech) */
+  --alma-code-bg: #0D1524;
+  --alma-code-header-bg: #131F33;
+  --alma-code-border: #22324B;
+  --alma-code-text: #E2E8F0;
+  --alma-code-muted: #94A3B8;
+
+  /* Syntax highlighting (bez fialové na tmavém pozadí) */
+  --alma-tok-cmd: #38BDF8;
+  --alma-tok-flag: #2DD4BF;
+  --alma-tok-str: #FBBF24;
+  --alma-tok-comment: #8599B2;
+  --alma-tok-path: #6EE7B7;
+  --alma-tok-var: #FB923C;
+  --alma-tok-key: #7DD3FC;
+
+  /* Terminál */
+  --alma-term-bg: #0A111D;
+  --alma-term-header: #111C2E;
+  --alma-term-input-bg: #0E1727;
+  --alma-term-border: #22334C;
+  --alma-term-prompt: #2DD4BF;
+  --alma-term-text: #E2E8F0;
+
+  /* Stíny & fokus */
+  --alma-shadow-xs: 0 1px 2px rgba(15, 41, 66, 0.05);
+  --alma-shadow-sm: 0 2px 6px rgba(15, 41, 66, 0.06), 0 1px 2px rgba(15, 41, 66, 0.04);
+  --alma-shadow-md: 0 8px 24px rgba(15, 41, 66, 0.09), 0 2px 6px rgba(15, 41, 66, 0.04);
+  --alma-shadow-lg: 0 20px 44px rgba(15, 41, 66, 0.16), 0 4px 12px rgba(15, 41, 66, 0.08);
+  --alma-backdrop: rgba(11, 18, 32, 0.50);
+  --alma-focus-ring: 0 0 0 3px rgba(16, 123, 191, 0.30);
+
+  /* Rozměry & poloměry */
+  --alma-radius-xs: 4px;
+  --alma-radius-sm: 6px;
+  --alma-radius-md: 10px;
+  --alma-radius-lg: 14px;
+  --alma-radius-pill: 9999px;
+
+  --alma-topbar-height: 60px;
+  --alma-sidebar-width: 276px;
+  --alma-toc-width: 228px;
+
+  /* Z-index & animace */
+  --alma-z-sticky: 20;
+  --alma-z-topbar: 40;
+  --alma-z-backdrop: 50;
+  --alma-z-sidebar-mobile: 60;
+  --alma-z-modal: 90;
+  --alma-z-toast: 100;
+  --alma-z-progress: 110;
+
+  --alma-transition-fast: 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --alma-transition-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Značkové akcenty v dark režimu */
+  --alma-navy: #0F2942;
+  --alma-cerulean: #38BDF8;
+  --alma-cerulean-hover: #7DD3FC;
+  --alma-cerulean-text: #38BDF8;
+  --alma-cerulean-soft: rgba(56, 189, 248, 0.14);
+  --alma-teal: #2DD4BF;
+  --alma-teal-hover: #5EEAD4;
+  --alma-teal-text: #2DD4BF;
+  --alma-teal-soft: rgba(45, 212, 191, 0.14);
+
+  /* Hluboký slate-navy povrch */
+  --alma-bg: #0B1220;
+  --alma-bg-subtle: #101A2C;
+  --alma-surface: #121C2E;
+  --alma-surface-elevated: #17243B;
+  --alma-surface-hover: #1B2A44;
+  --alma-topbar-bg: rgba(11, 18, 32, 0.92);
+  --alma-sidebar-bg: #0E1729;
+
+  /* Text */
+  --alma-text-strong: #F8FAFC;
+  --alma-text: #E2E8F0;
+  --alma-text-secondary: #CBD5E1;
+  --alma-text-muted: #94A3B8;
+  --alma-text-inverse: #0B1220;
+
+  /* Ohraničení & děliče */
+  --alma-border: #202E46;
+  --alma-border-strong: #304364;
+  --alma-divider: #1B273D;
+
+  /* Sémantické stavy */
+  --alma-info: #38BDF8;
+  --alma-info-bg: rgba(56, 189, 248, 0.10);
+  --alma-info-border: rgba(56, 189, 248, 0.28);
+
+  --alma-tip: #2DD4BF;
+  --alma-tip-bg: rgba(45, 212, 191, 0.10);
+  --alma-tip-border: rgba(45, 212, 191, 0.28);
+
+  --alma-warn: #FBBF24;
+  --alma-warn-bg: rgba(251, 191, 36, 0.10);
+  --alma-warn-border: rgba(251, 191, 36, 0.30);
+
+  --alma-danger: #FB7185;
+  --alma-danger-bg: rgba(251, 113, 133, 0.11);
+  --alma-danger-border: rgba(251, 113, 133, 0.30);
+
+  /* Inline kód */
+  --alma-inline-code-bg: #1A2740;
+  --alma-inline-code-text: #E2E8F0;
+  --alma-inline-code-border: #2A3C5D;
+
+  /* Kódové bloky & terminál */
+  --alma-code-bg: #09101D;
+  --alma-code-header-bg: #0F192B;
+  --alma-code-border: #20314B;
+  --alma-code-text: #E2E8F0;
+  --alma-code-muted: #94A3B8;
+
+  /* Stíny & fokus */
+  --alma-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --alma-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --alma-shadow-md: 0 10px 28px rgba(0, 0, 0, 0.44);
+  --alma-shadow-lg: 0 24px 52px rgba(0, 0, 0, 0.58);
+  --alma-backdrop: rgba(4, 8, 16, 0.72);
+  --alma-focus-ring: 0 0 0 3px rgba(45, 212, 191, 0.34);
+}
